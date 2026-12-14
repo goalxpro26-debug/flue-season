@@ -1,0 +1,18 @@
+expected bot scores: {"1":2275,"2":2825,"3":3150,"4":3025,"5":3575,"6":4200,"7":4075,"8":4750,"9":4550,"10":4400,"11":4300,"12":4200}
+title: {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","covered":"0","total":"0","mistakes":"0","removals":"0","clean":"0","sel":"0","selrot":"0","time":"0","cols":"0","rows":"0","cell":"0.00","left":"0.00","top":"0.00","hint":"-","paused":"0","muted":"0","auto":"0","mission":"","fails":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+levels: levels
+L1 PASS screen=win score=2275 expected=2275 stars=3 missionok=1 covered=21/21 mistakes=0 removals=0 time_left=201
+L2 PASS screen=win score=2825 expected=2825 stars=3 missionok=1 covered=26/26 mistakes=0 removals=0 time_left=206
+L3 PASS screen=win score=3150 expected=3150 stars=3 missionok=1 covered=29/29 mistakes=0 removals=0 time_left=215
+L4 PASS screen=win score=3025 expected=3025 stars=3 missionok=1 covered=28/28 mistakes=0 removals=0 time_left=210
+L5 PASS screen=win score=3575 expected=3575 stars=3 missionok=1 covered=33/33 mistakes=0 removals=0 time_left=228
+L6 PASS screen=win score=4200 expected=4200 stars=3 missionok=1 covered=39/39 mistakes=0 removals=0 time_left=242
+L7 PASS screen=win score=4075 expected=4075 stars=3 missionok=1 covered=38/38 mistakes=0 removals=0 time_left=238
+L8 PASS screen=win score=4750 expected=4750 stars=3 missionok=1 covered=44/44 mistakes=0 removals=0 time_left=253
+L9 PASS screen=win score=4550 expected=4550 stars=3 missionok=1 covered=42/42 mistakes=0 removals=0 time_left=257
+L10 PASS screen=win score=4400 expected=4400 stars=3 missionok=1 covered=41/41 mistakes=0 removals=0 time_left=194
+L11 PASS screen=win score=4300 expected=4300 stars=3 missionok=1 covered=40/40 mistakes=0 removals=0 time_left=237
+L12 PASS screen=win score=4200 expected=4200 stars=3 missionok=1 covered=39/39 mistakes=0 removals=0 time_left=259
+real errors: 0 
+
+SWEEP 12/12 levels won by autoplay at exact bot score

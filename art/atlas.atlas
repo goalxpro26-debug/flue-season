@@ -1,0 +1,42 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/title.png"
+}
+images {
+  image: "/art/brick.png"
+}
+images {
+  image: "/art/hole.png"
+}
+images {
+  image: "/art/stone.png"
+}
+images {
+  image: "/art/flue.png"
+}
+images {
+  image: "/art/smoke.png"
+}
+images {
+  image: "/art/particle.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/check.png"
+}
+images {
+  image: "/art/oven.png"
+}
+images {
+  image: "/art/bread.png"
+}
+images {
+  image: "/art/sun.png"
+}

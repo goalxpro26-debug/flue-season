@@ -1,0 +1,312 @@
+[
+  {
+    "name": "page loads, title state reported (Flue Season bundle)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"0\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"0\",\"cols\":\"0\",\"rows\":\"0\",\"cell\":\"0.00\",\"left\":\"0.00\",\"top\":\"0.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"\"}"
+  },
+  {
+    "name": "canvas non-blank (title screenshot, distinct colors)",
+    "ok": true,
+    "detail": "distinct=2651"
+  },
+  {
+    "name": "level defs parsed from levels.lua (12 levels, L1 bot 2275)",
+    "ok": true,
+    "detail": "defs=12 L1bot=2275"
+  },
+  {
+    "name": "GamePix SDK loads (window.GamePix object)",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+  },
+  {
+    "name": "GamePix lifecycle/ads/events API present",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+  },
+  {
+    "name": "soundOff/soundOn declared (GamePix.soundOff/soundOn + GamePix.on.*)",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+  },
+  {
+    "name": "GamePix loaded() reported from Lua at title",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no GameDistribution residue in page (GD_OPTIONS/gdsdk absent)",
+    "ok": true,
+    "detail": "{\"gdOptions\":\"undefined\",\"gdsdk\":\"undefined\"}"
+  },
+  {
+    "name": "HOW TO PLAY opens overlay (screen stays title)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"0\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"0\",\"cols\":\"0\",\"rows\":\"0\",\"cell\":\"0.00\",\"left\":\"0.00\",\"top\":\"0.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:4,ovl:false\"}"
+  },
+  {
+    "name": "GOT IT closes how-to overlay",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"0\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"0\",\"cols\":\"0\",\"rows\":\"0\",\"cell\":\"0.00\",\"left\":\"0.00\",\"top\":\"0.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "PLAY starts level 1 (6x4 wall, 21 holes, hint available)",
+    "ok": true,
+    "detail": "level=1 total=21 hint=1.0.0.3 mission=Take back no bricks"
+  },
+  {
+    "name": "pre-roll interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "GamePix gameStart() reported from Lua on level start",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "game resumed after pre-roll (paused=0)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"21\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"210\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"1.0.0.3\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "MENU returns to title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"21\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"209\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "U unlock accepted on title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"21\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"209\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "level select starts L1",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"21\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"206\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"1.0.0.3\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:nil\"}"
+  },
+  {
+    "name": "tap tray brick selects hinted piece 1",
+    "ok": true,
+    "detail": "sel=1 dbg=tray:1:true"
+  },
+  {
+    "name": "ROTATE button turns brick to hinted rotation 3",
+    "ok": true,
+    "detail": "selrot=3 dbg=rotate:true"
+  },
+  {
+    "name": "tap hole places brick (3 cells sealed, score 325 with clean bonus)",
+    "ok": true,
+    "detail": "covered=3 score=325 dbg=place:0,0:true:nil"
+  },
+  {
+    "name": "brick anchored on a flue is refused (-15, nothing sealed)",
+    "ok": true,
+    "detail": "mistakes=1 score=310 dbg=place:1,0:false:flue"
+  },
+  {
+    "name": "UNDO takes brick back (0 sealed, 1 removal, clean bonus gone)",
+    "ok": true,
+    "detail": "covered=0 removals=1 score=-25"
+  },
+  {
+    "name": "HINT button reports a solver step",
+    "ok": true,
+    "detail": "dbg=hint:1.0.0.3"
+  },
+  {
+    "name": "R restarts level 1 (score 0, nothing sealed, no mistakes)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"21\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"207\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"1.0.0.3\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"restart,scr:play,pau:false,over:false\"}"
+  },
+  {
+    "name": "pause key pauses in play",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"21\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"207\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"1.0.0.3\",\"paused\":\"1\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"restart,scr:play,pau:false,over:false\"}"
+  },
+  {
+    "name": "pause key resumes in play",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"21\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"204\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"1.0.0.3\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"restart,scr:play,pau:false,over:false\"}"
+  },
+  {
+    "name": "mute toggle flips muted state in play",
+    "ok": true,
+    "detail": "muted 0 -> 1"
+  },
+  {
+    "name": "autoplay turns on",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"2275\",\"covered\":\"21\",\"total\":\"21\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"7\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"199\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"1\",\"won\":\"1\",\"stars\":\"3\",\"missionok\":\"1\",\"ovl\":\"0\",\"endp\":\"win\",\"dbg\":\"end_level:true,over_before:false\"}"
+  },
+  {
+    "name": "autoplay wins L1 (exact bot score 2275, 3 stars, mission met)",
+    "ok": true,
+    "detail": "screen=win score=2275 stars=3 missionok=1 covered=21/21"
+  },
+  {
+    "name": "NEXT LEVEL starts level 2 (6x5 wall, 26 holes)",
+    "ok": true,
+    "detail": "level=2 total=26"
+  },
+  {
+    "name": "level-complete interstitial pauses then resumes (L1->L2)",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "MENU returns to title after NEXT LEVEL",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"26\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"218\",\"cols\":\"6\",\"rows\":\"5\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"567.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Refused placements: at most 1\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "level select opens from title",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"26\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"218\",\"cols\":\"6\",\"rows\":\"5\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"567.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Refused placements: at most 1\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:2,ovl:false\"}"
+  },
+  {
+    "name": "save unlocks next level in-session (L2 tile loads)",
+    "ok": true,
+    "detail": "level=2"
+  },
+  {
+    "name": "back to title from play",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"26\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"216\",\"cols\":\"6\",\"rows\":\"5\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"567.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Refused placements: at most 1\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "dusk timer running out loses the level",
+    "ok": true,
+    "detail": "screen=lose covered=0/26 time=0"
+  },
+  {
+    "name": "TRY AGAIN restarts level 2 (fresh dusk timer)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"26\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"216\",\"cols\":\"6\",\"rows\":\"5\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"567.00\",\"hint\":\"1.0.0.2\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Refused placements: at most 1\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:45,ovl:true\"}"
+  },
+  {
+    "name": "back to title after lose path",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"26\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"216\",\"cols\":\"6\",\"rows\":\"5\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"567.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Refused placements: at most 1\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"26\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"216\",\"cols\":\"6\",\"rows\":\"5\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"567.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Refused placements: at most 1\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "endless mode starts (wave 1, holes to seal, hint available)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"20\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"230\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"1.0.0.1\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:3,ovl:false\"}"
+  },
+  {
+    "name": "endless wave 1 won by autoplay (all sealed, 3 stars, mission met)",
+    "ok": true,
+    "detail": "screen=win score=2175 wave=1 covered=20/20"
+  },
+  {
+    "name": "NEXT WAVE starts endless wave 2",
+    "ok": true,
+    "detail": "wave=2"
+  },
+  {
+    "name": "endless level-complete interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "pause key pauses in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"18\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"227\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"1.0.0.1\",\"paused\":\"1\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Refused placements: at most 2\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:30,ovl:true\"}"
+  },
+  {
+    "name": "pause key resumes in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"18\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"225\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"1.0.0.1\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Refused placements: at most 2\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:30,ovl:true\"}"
+  },
+  {
+    "name": "mute toggle flips muted state in endless",
+    "ok": true,
+    "detail": "muted 1 -> 0"
+  },
+  {
+    "name": "endless fail 1 counted (wave 2)",
+    "ok": true,
+    "detail": "fails=1 wave=2"
+  },
+  {
+    "name": "endless fail 2 counted (wave 3)",
+    "ok": true,
+    "detail": "fails=2 wave=3"
+  },
+  {
+    "name": "endless fail 3 counted (wave 4)",
+    "ok": true,
+    "detail": "fails=3 wave=4"
+  },
+  {
+    "name": "endless run ends after 3 failed waves (3 fails)",
+    "ok": true,
+    "detail": "fails=3 screen=lose"
+  },
+  {
+    "name": "run-over NEW RUN restarts endless at wave 1",
+    "ok": true,
+    "detail": "screen=play wave=1"
+  },
+  {
+    "name": "back to title after endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"score\":\"0\",\"covered\":\"0\",\"total\":\"20\",\"mistakes\":\"0\",\"removals\":\"0\",\"clean\":\"0\",\"sel\":\"0\",\"selrot\":\"0\",\"time\":\"230\",\"cols\":\"6\",\"rows\":\"4\",\"cell\":\"92.00\",\"left\":\"129.00\",\"top\":\"521.00\",\"hint\":\"-\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Take back no bricks\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "Player soundOff handler mutes the game (muted 0 -> 1)",
+    "ok": true,
+    "detail": "muted=1 flag=1"
+  },
+  {
+    "name": "Player soundOn handler restores sound (muted 1 -> 0)",
+    "ok": true,
+    "detail": "muted=0 flag=0"
+  },
+  {
+    "name": "GamePix.on.soundOff alias also mutes",
+    "ok": true,
+    "detail": "muted=1"
+  },
+  {
+    "name": "GamePix.on.soundOn alias also restores",
+    "ok": true,
+    "detail": "muted=0"
+  },
+  {
+    "name": "no \"soundOff function not declared\" warning in console",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "save file present in IndexedDB persistent mount (flue_season)",
+    "ok": true,
+    "detail": "/data:21 stores=FILE_DATA FILE_DATA keys=[\"/data/.Defold\",\"/data/.flue_season\",\"/data/.flue_season/flue_season.save\"]"
+  },
+  {
+    "name": "save/load: title returns after reload with persisted muted state",
+    "ok": true,
+    "detail": "screen=title muted 1 -> 1"
+  },
+  {
+    "name": "GamePix loaded() reported again after reload",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "soundOff/soundOn still declared after reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no page/console errors (excluding GamePix SDK network noise)",
+    "ok": true,
+    "detail": ""
+  }
+]

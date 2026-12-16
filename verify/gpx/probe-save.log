@@ -1,0 +1,6 @@
+boot1 {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","covered":"0","total":"0","mistakes":"0","removals":"0","clean":"0","sel":"0","selrot":"0","time":"0","cols":"0","rows":"0","cell":"0.00","left":"0.00","top":"0.00","hint":"-","paused":"0","muted":"0","auto":"0","mission":"","fails":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+after m attempt 0 muted 1
+waiting 20s for IDBFS sync...
+indexedDB databases: /data:21 stores=FILE_DATA FILE_DATA keys=["/data/.Defold","/data/.flue_season","/data/.flue_season/flue_season.save"]
+boot2 after reload muted= 1 {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","covered":"0","total":"0","mistakes":"0","removals":"0","clean":"0","sel":"0","selrot":"0","time":"0","cols":"0","rows":"0","cell":"0.00","left":"0.00","top":"0.00","hint":"-","paused":"0","muted":"1","auto":"0","mission":"","fails":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+PROBE PASS save persisted

@@ -1,9 +1,9 @@
--- Flue Season: controller. Owns save data, level flow, GD ads,
+-- Flue Season: controller. Owns save data, level flow, GamePix SDK,
 -- music. The view (gui#gui) owns the stall, the order cards, the
 -- rack and the bench, input and animations. The game model lives
--- in main/model.lua (pure logic). All gdsdk calls go through
--- main/gd_ads.lua (pcall-guarded) so the game runs fine with no
--- SDK / no network.
+-- in main/model.lua (pure logic). All GamePix calls go through
+-- main/gpx.lua (pcall-guarded) so the game runs fine with no SDK /
+-- no network.
 --
 -- Addons: insality/defold-audio via main/sfx.lua (sound groups,
 -- music fades, random brick pitch), insality/defold-tweener and
@@ -11,7 +11,7 @@
 -- explicit persistent path -- see SAVE_FILE below.
 local sfx = require("main.sfx")
 local levels = require("main.levels")
-local gd_ads = require("main.gd_ads")
+local gpx = require("main.gpx")
 
 local GUI = "gui#gui"
 -- sys.get_save_file puts the save inside the persistent data root
@@ -40,6 +40,20 @@ local function persist(self)
   pcall(sys.save, SAVE_FILE, self.save)
 end
 
+-- Effective mute = saved in-game mute OR GamePix Player sound toggle
+-- (soundOff) OR ad pause OR user pause. The Player toggle is kept
+-- separate (self.player_muted) so it never overwrites the saved
+-- preference; soundOn restores whatever the game itself had set.
+local function effective_muted(self)
+  return self.muted or self.player_muted or self.ad_paused
+    or self.user_paused
+end
+
+local function apply_mute(self)
+  sfx.set_muted(effective_muted(self))
+  msg.post(GUI, "set_mute", { muted = effective_muted(self) })
+end
+
 local function show_title(self)
   self.screen = "title"
   self.user_paused = false
@@ -48,8 +62,11 @@ local function show_title(self)
     unlocked = self.save.unlocked,
     stars = self.save.stars,
     endless_best = self.save.endless_best,
-    muted = self.save.muted,
+    muted = effective_muted(self),
   })
+  -- The title screen is up: the game can be shown (GamePix manual
+  -- lifecycle). gpx.loaded() is once-only, so re-showing is safe.
+  gpx.loaded()
 end
 
 local function show_levels(self)
@@ -57,7 +74,7 @@ local function show_levels(self)
   msg.post(GUI, "show_levels", {
     unlocked = self.save.unlocked,
     stars = self.save.stars,
-    muted = self.save.muted,
+    muted = effective_muted(self),
   })
 end
 
@@ -71,11 +88,13 @@ local function start_level(self, n, endless, wave)
   -- rebuilds the same deterministic def from main/levels.lua using
   -- only the scalars below.
   sfx.music("bgm_game")
+  -- First level start is real gameplay start (GamePix manual lifecycle).
+  gpx.game_start()
   msg.post(GUI, "show_play", {
     level = n,
     endless = endless or false,
     wave = wave or 0,
-    muted = self.save.muted,
+    muted = effective_muted(self),
   })
 end
 
@@ -85,27 +104,41 @@ function init(self)
   self.screen = "title"
   self.ad_paused = false
   self.user_paused = false
+  self.player_muted = false
   self.endless_wave = 1
   self.endless_fails = 0
   self.endless_score = 0
   self.endless_waves = 0
   sfx.init(self.muted)
-  gd_ads.init(
-    function() -- SDK_GAME_PAUSE: mute + pause + block input
-      if not self.ad_paused then
-        self.ad_paused = true
-        sfx.set_muted(true)
-        msg.post(GUI, "ad_pause", {})
-      end
-    end,
-    function() -- SDK_GAME_START / resume / ad error: resume
-      if self.ad_paused then
-        self.ad_paused = false
-        sfx.set_muted(self.muted)
-        msg.post(GUI, "ad_resume", {})
-      end
-    end)
   show_title(self)
+end
+
+function update(self, dt)
+  -- GamePix ad pause: the Player fires the SDK pause handler before
+  -- an ad and the resume handler after it (or immediately if no ad
+  -- could be shown / the ad errored). The injected glue sets
+  -- window.__gpx_paused and window.__gpx_hidden; poll once per frame
+  -- and apply transitions. The flags are the source of truth, so a
+  -- missed event can never leave the game stuck paused or muted.
+  local want = gpx.poll_paused()
+  if want and not self.ad_paused then
+    self.ad_paused = true
+    apply_mute(self)
+    msg.post(GUI, "ad_pause", {})
+  elseif not want and self.ad_paused then
+    self.ad_paused = false
+    apply_mute(self)
+    msg.post(GUI, "ad_resume", {})
+  end
+  -- GamePix Player sound toggle (soundOff/soundOn handlers in the
+  -- injected glue set window.__gpx_sound_off). Poll the flag and
+  -- mute/unmute through the same effective-mute path as the in-game
+  -- mute button, without touching the saved preference.
+  local sound_off = gpx.poll_sound_off()
+  if sound_off ~= self.player_muted then
+    self.player_muted = sound_off
+    apply_mute(self)
+  end
 end
 
 function on_message(self, message_id, message, sender)
@@ -114,7 +147,7 @@ function on_message(self, message_id, message, sender)
     if not self.save.played_once then
       self.save.played_once = true
       persist(self)
-      gd_ads.show_preroll()
+      gpx.show_interstitial()
     end
     start_level(self, math.min(self.save.unlocked, #levels.LEVELS), false)
   elseif message_id == hash("ui_levels") then
@@ -157,6 +190,7 @@ function on_message(self, message_id, message, sender)
       persist(self)
     end
     self.screen = "win"
+    gpx.happy_moment("level_complete")
     sfx.stop_music()
     sfx.play("sfx_win")
     msg.post(GUI, "show_win", {
@@ -190,6 +224,7 @@ function on_message(self, message_id, message, sender)
       end
     end
     self.screen = "lose"
+    gpx.sad_moment(self.endless and "game_over" or "level_failed")
     sfx.stop_music()
     sfx.play("sfx_lose")
     msg.post(GUI, "show_lose", {
@@ -207,7 +242,7 @@ function on_message(self, message_id, message, sender)
     })
   elseif message_id == hash("ui_next") then
     -- Interstitial on level complete: shown when the player taps Next.
-    gd_ads.show_interstitial()
+    gpx.show_interstitial()
     if self.endless then
       self.endless_wave = (self.endless_wave or 1) + 1
       start_level(self, 1, true, self.endless_wave)
@@ -235,17 +270,16 @@ function on_message(self, message_id, message, sender)
     show_title(self)
   elseif message_id == hash("ui_pause") then
     self.user_paused = true
-    sfx.set_muted(true)
+    apply_mute(self)
     msg.post(GUI, "show_pause", {})
   elseif message_id == hash("ui_resume") then
     self.user_paused = false
-    sfx.set_muted(self.muted or self.ad_paused)
+    apply_mute(self)
     msg.post(GUI, "hide_pause", {})
   elseif message_id == hash("ui_mute") then
     self.muted = not self.muted
     self.save.muted = self.muted
     persist(self)
-    sfx.set_muted(self.muted or self.ad_paused or self.user_paused)
-    msg.post(GUI, "set_mute", { muted = self.muted })
+    apply_mute(self)
   end
 end
